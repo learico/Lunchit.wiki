@@ -18,23 +18,28 @@ Users can customize their profiles by adding a profile photo, interests, and mor
 Ease of use for any personas.
 
 * Search:
+
 The users have the possibility to search for any colleague working in the same company and at the same place.
 Ease of use for any personas external or internal.
   
 * By criteria:
+
 Customers can filter searches with specificities to find colleagues with the same centers of interest or job.
 Ease of use for any personas.
 
 * Chat:
+
 This feature allows you to exchange between users of the application. send messages and receive them.
 Ease of use for any personas.
 
 * Create Invitation : 
+
 Users can login and send invitations with selected users.
 They can therefore decline to accept or refuse this one.
 Ease of use for any personas.
 
 * Calendar : 
+
 They can choose a time and a date to send the invitation.
 But also be able to have a follow-up of their lunch already configure
 Ease of use for any personas.
