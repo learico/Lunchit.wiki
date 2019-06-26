@@ -1,10 +1,10 @@
 # come to discover my Persona !
 
-[Frank](Resources/Persona/Frank.pdf "Frank persona")
+[Frank](https://github.com/learico/LunchItme/blob/master/Resources/Persona/Thierry%20.pdf "Frank persona")
 
 
 
-![Thierry junior developer](https://github.com/learico/LunchItme/blob/master/Resources/Persona/Thierry%20.pdf)
+![Thierry junior developer](/Resources/Persona/Thierry%20.pdf)
 
 ![Iona intern Developer](https://github.com/learico/LunchItme/blob/master/Resources/Persona/Ioana.pdf)
 
