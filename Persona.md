@@ -1,5 +1,7 @@
 # come to discover my Persona !
 
+[Frank](Resources/Persona/Frank.pdf)
+
 
 
 ![Thierry junior developer](https://github.com/learico/LunchItme/blob/master/Resources/Persona/Thierry%20.pdf)
