@@ -1,20 +1,28 @@
- ## To realize LunchItme I made a benchmark by analyzing the pros and cons of social applications having similarities more or less close to my project.
+## To realize LunchItme I made a benchmark by analyzing the pros and cons of social applications having similarities more or less close to my project.
 
-## my benchmark is based on these two applications : 
+## My benchmark is based on these two applications : 
  
-*  ##  Linkedin :
+* ##  Linkedin :
 
-  ###  Performance topic:
+###  Performance topic:
 
-  * Io / Android mobile application that is more efficient than the responsive site.
+* Io / Android mobile application that is more efficient than the responsive site.
+* 
+* 
 
- ###  Ergonomics:
+###  Ergonomics:
+* 
+* 
+* 
 
- ###  User experience:
- *  notification on the mobile, but no popup or sms for notifications on the web app.
-  A lot of different information on the homepage but easy enough to navigate.
+###  User experience:
 
- ### Great features:
+*  notification on the mobile, but no popup or sms for notifications on the web app. A lot of different information on the homepage but easy enough to navigate.
+
+### Great features:
+* 
+* 
+* 
 
 
 *  ##  Lunchzeit:
@@ -46,5 +54,9 @@
 * Share availability (set availability for coffe and lunch by using the in app calendar),
 * Lunch request (send an invite lunch request in one click),
 * Chat (schedule the perfect lunch time and continue to discuss after the meeting),
+[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchzeit_chat.png|Chat]]
+
 * Randomizer (a specific algorithm to find somone to have lunch with randomly),
+[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchzeit_randomizer.png|Randomizer]]
+
 * Events planning (create events on specific time on date and innvite people to this event).
