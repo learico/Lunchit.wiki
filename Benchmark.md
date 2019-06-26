@@ -1,4 +1,6 @@
- ## my benchmark is based on these two applications 
+ ## To realize LunchTime I made a benchmark by analyzing the advantages and disadvantages of social applications having similarities more or less close to my project.
+
+### my benchmark is based on these two applications : 
  
  > Linkedin :
 
@@ -20,3 +22,5 @@
  * ergonomics:
  * user experience:
  * great features:
+
+* LunchItme : 
