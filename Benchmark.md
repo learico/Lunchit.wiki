@@ -1,6 +1,6 @@
  ## my benchmark is based on these two applications 
  
- > linkedin :
+ > Linkedin :
 
   * performance topic:
   Io / Android mobile application that is more efficient than the responsive site.
@@ -13,7 +13,7 @@
 
  * great features:
 
- > Discord:
+ > Lunchzeit:
 
  * performance topic:
 
