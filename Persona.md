@@ -15,6 +15,7 @@ Hello me it's Frank come to discover me and learn more about me:
 
 * [Frank freelance](https://github.com/learico/LunchItme/blob/master/Resources/Persona/Frank.png)
 
+![Frank](/Rsources/Persona/Frank.png)
 Hello me it's Pascal come to discover me and learn more about me:
 
 * [Pascal](https://github.com/learico/LunchItme/blob/master/Resources/Persona/Pascal.pdf)
