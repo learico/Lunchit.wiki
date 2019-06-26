@@ -6,12 +6,12 @@
 
   ###  Performance topic:
 
-  Io / Android mobile application that is more efficient than the responsive site.
+  * Io / Android mobile application that is more efficient than the responsive site.
 
  ###  Ergonomics:
 
  ###  User experience:
-  notification on the mobile, but no popup or sms for notifications on the web app.
+ *  notification on the mobile, but no popup or sms for notifications on the web app.
   A lot of different information on the homepage but easy enough to navigate.
 
  ### Great features:
@@ -19,7 +19,7 @@
 
 *  ##  Lunchzeit:
 
- ###  performance topic:
+ ###  Performance topic:
 
 * 
 * 
@@ -37,6 +37,7 @@
 *  Mobile Friendly iOS and Android app,
 *  One step authentification,
 *  Access to the main features from any pages (sticky footer)
+[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmark/lunchzeit_footer.png|lunchzeit footer]]
 
 
  ###  great features:
