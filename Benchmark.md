@@ -2,27 +2,30 @@
 
 ## My benchmark is based on these two applications : 
  
-* ##  Linkedin :
+* ##  Facebook Workplace :
 
 ###  Performance topic:
 
-* Io / Android mobile application that is more efficient than the responsive site.
-* 
-* 
+* Users can have access to the API to build services around Workplace network 
 
 ###  Ergonomics:
-* 
-* 
-* 
+
+* iOS ans Android mobile application that is more efficient than the responsive Website version
 
 ###  User experience:
 
-*  notification on the mobile, but no popup or sms for notifications on the web app. A lot of different information on the homepage but easy enough to navigate.
+* Push notifications thanks to the mobile iOS and Android app 
+* Too many information / features from the homepage (not easy to navigate through all the features)
 
 ### Great features:
-* 
-* 
-* 
+
+* First login tutorial (helps users to take advantage off the app in no time)
+* Contact book an search panel (filter by name, firstname, groups, job title and business unite)
+* Profile customisation (profile picture upload, job title, location, business unite)
+* Access to profile details (email, phone number, spoken languages)
+* Groups : create groups based on interests, professional skills & others
+* Choose the language app 
+* Help center + contact form to ask for new features that can improve user experience 
 
 
 *  ##  Lunchzeit:
