@@ -2,7 +2,7 @@ Welcome to the LunchItme wiki!
 
 LunchItMe is a social Web-app that allows employees from the same company to find people who share common interests for lunch.
 
-The goal is to strengthen links at work by organizing meals with colleagues, even if they do not know each other because the office environment and the relationship with colleagues are the two main factors contributing to the quality of life at work. for 49% of employees, but also for 54% of managers.
+The goal is to strengthen links at work by organizing meals with colleagues, even if they do not know each other because the office environment and the relationship with colleagues are the two main factors contributing to the quality of life at work.
 
 It allows the user to meet colleagues with whom they share the same interests, the same culinary tastes and the skills that interest you at lunch.
 
