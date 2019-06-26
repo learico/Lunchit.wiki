@@ -54,9 +54,9 @@
 * Share availability (set availability for coffe and lunch by using the in app calendar),
 * Lunch request (send an invite lunch request in one click),
 * Chat (schedule the perfect lunch time and continue to discuss after the meeting),
-[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchzeit_chat.png|Chat]]
+[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchzeit_chat.png|chat]]
 
 * Randomizer (a specific algorithm to find somone to have lunch with randomly),
-[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchzeit_randomizer.png|Randomizer]]
+[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchzeit_randomizer.png|randomizer]]
 
 * Events planning (create events on specific time on date and innvite people to this event).
