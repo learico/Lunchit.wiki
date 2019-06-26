@@ -17,4 +17,4 @@ Hello me it's Frank come to discover me and learn more about me:
 
 Hello me it's Pascal come to discover me and learn more about me:
 
-[Pascal](https://github.com/learico/LunchItme/blob/master/Resources/Persona/Pascal.pdf)
+* [Pascal](https://github.com/learico/LunchItme/blob/master/Resources/Persona/Pascal.pdf)
