@@ -9,6 +9,7 @@
 
  * user experience:
   notification on the mobile, but no popup or sms for notifications on the web app.
+  A lot of different information on the homepage but easy enough to navigate.
 
  * great features:
 
