@@ -37,7 +37,7 @@
 *  Mobile Friendly iOS and Android app,
 *  One step authentification,
 *  Access to the main features from any pages (sticky footer)
-[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmark/lunchzeit_footer.png|lunchzeit footer]]
+[[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchzeit_footer.png|lunchzeit footer]]
 
 
  ###  great features:
