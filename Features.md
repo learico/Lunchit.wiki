@@ -1,6 +1,6 @@
 ## Here are the main lines of functionality : 
 
-### * Authentification:
+* ###  Authentification:
 
 The ability to identify yourself with his identification number and the same password that we already have in our company to make life easier.
 Even for an external bank that also exists in this database.
