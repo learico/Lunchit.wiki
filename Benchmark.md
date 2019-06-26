@@ -1,26 +1,49 @@
- ### To realize LunchTime I made a benchmark by analyzing the advantages and disadvantages of social applications having similarities more or less close to my project.
+ ## To realize LunchItme I made a benchmark by analyzing the pros and cons of social applications having similarities more or less close to my project.
 
-### my benchmark is based on these two applications : 
+## my benchmark is based on these two applications : 
  
- > Linkedin :
+*  ##  Linkedin :
 
-  * performance topic:
+  ###  Performance topic:
+
   Io / Android mobile application that is more efficient than the responsive site.
 
- * ergonomics:
+ ###  Ergonomics:
 
- * user experience:
+ ###  User experience:
   notification on the mobile, but no popup or sms for notifications on the web app.
   A lot of different information on the homepage but easy enough to navigate.
 
- * great features:
+ ### Great features:
 
- > Lunchzeit:
 
- * performance topic:
+*  ##  Lunchzeit:
 
- * ergonomics:
- * user experience:
- * great features:
+ ###  performance topic:
 
-* LunchItme : 
+* 
+* 
+* 
+
+
+ ### Ergonomics:
+
+* 
+* 
+* 
+
+ ###  User experience:
+
+*  Mobile Friendly iOS and Android app,
+*  One step authentification,
+*  Access to the main features from any pages (sticky footer)
+
+
+ ###  great features:
+
+* Profile customisation (profile picture upload, job title, interest, business unite),
+* Share availability (set availability for coffe and lunch by using the in app calendar),
+* Lunch request (send an invite lunch request in one click),
+* Chat (schedule the perfect lunch time and continue to discuss after the meeting),
+* Randomizer (a specific algorithm to find somone to have lunch with randomly),
+* Events planning (create events on specific time on date and innvite people to this event).
