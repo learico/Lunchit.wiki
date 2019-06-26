@@ -6,8 +6,6 @@ The goal is to strengthen links at work by organizing meals with colleagues, eve
 
 It allows the user to meet colleagues with whom they share the same interests, the same culinary tastes and the skills that interest you at lunch.
 
-So you have the opportunity to search for a colleague by criteria, send an invitation to the date and time that you would like to chat with also.
- 
 
 
 
