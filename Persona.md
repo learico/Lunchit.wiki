@@ -2,7 +2,7 @@
 
 
 
-[Thierry](/Resources/Persona/thierry.pdf)
+[Thierry](Resources/Persona/thierry.pdf)
 
 
 
