@@ -7,5 +7,7 @@
   Ease of use for any persona
 
 * Create profil:
-
+  Users will have the opportunity to customize their profiles by adding photos, 
+  and determine their interests as their favorite food, 
+  their hobbies or even sure what project they work.
 
