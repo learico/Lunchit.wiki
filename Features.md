@@ -18,28 +18,20 @@ Users will be able to search for any coworkers from the company and filter out w
 
 * ###  Chat:
 
-This feature allows you to exchange between users of the application. send messages and receive them.
-Ease of use for any personas.
+The chat will allow users to interact by private message inside the application.
 
-* ###  Create Invitation : 
+* ###  Create Invitation: 
 
-Users can login and send invitations with selected users.
-They can therefore decline to accept or refuse this one.
-Ease of use for any personas.
+Users can send lunch invites to selected profiles. Requested profiles will have the option to accept or decline the invitations.
 
-* ###  Calendar : 
+* ###  Calendar: 
 
-They can choose a time and a date to send the invitation.
-But also be able to have a follow-up of their lunch already configure
-Ease of use for any personas.
+By using the calendar users can easily concert themselves on a date and time for the lunch. They will also be able to have a follow-up of their lunch already scheduled, and be notified for an upcoming lunch. 
 
-* ###  Automatic notification : 
+* ###  Automatic notification: 
 
-Notifications will be sent each time there is an event such as an invitation, a message.
-But also if a lunch is already scheduling an alert so they do not forget it.
-Ease of use for any personas
+Notifications will be sent every time there is an event such as an invitation, a message or any major app interaction.
 
-* ###  Connect between people with same centers of interest:
+* ###  Connect with people sharing same interests:
 
-Suggestion of randomizer suggestions will be proposed according to their centers of interest.
-Ease of use for any personas.
+A randomizer algorithm will suggest people to connect with according to their interests.
