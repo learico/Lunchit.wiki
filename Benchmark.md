@@ -65,4 +65,17 @@
 
 * ## LunchItme : 
 
+Va offrir a ces utilisateur une application facile d'utilisation, faite pour toutes les entreprises et qui a pour objectif principal de rencontrer de nouveaux collaborateurs et de ne jamais déjeuner seul . En les aidants avec des suggestions à rencontrer des personnes pouvant avoir des intérêts commun.
+
+**Performance topic:** Reliability de la data (call de la bdd existant connection avec des credential déjà existant)
+ 
+**Ergonomie :** application réactive
+
+**Expérience utilisateur :** interface épure et accessible pour tous  
+
+**Fonctionnalités :**  - Random suggestion (food, hobbies ...)
+                       - Lunch request send an invite lunch request in one click
+                       - Chat 
+                       - Push notifications
+                       - Profile customisation
 
