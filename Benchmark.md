@@ -6,7 +6,7 @@
 
 ###  Performance topic:
 
-* Users can have access to the API to build services around Workplace network 
+* A closed environment, each company has its own space (only employees of the company are present)
 
 ###  Ergonomics:
 
@@ -61,3 +61,8 @@
                                                    
 
 * Events planning (create events on specific time on date and innvite people to this event).
+
+
+* ## LunchItme : 
+
+
