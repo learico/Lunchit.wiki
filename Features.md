@@ -1,31 +1,20 @@
-## Here are the main lines of functionality : 
+## A non-exhaustive list of LunchItMe core features : 
 
 * ###  Authentification:
 
-The ability to identify yourself with his identification number and the same password that we already have in our company to make life easier.
-Even for an external bank that also exists in this database.
-Ease of use for all characters.
+LunchItMe Authentification process is fully integrated to the IT infrastructure of the company. Users will be able to login themselves with their SG ID number and the same password. Any people involve in the SG corporate life, could benefit from LunchItMe.
 
-* ###  Auto Generating Information:
+* ###  Auto Generating profile information:
 
-At the first connection certain obligatory information will be generated automatically, 
-thanks to connection by the base to give the bank.
-To give more comfort to all users.
+At the first user authentification some mandatory information will be filled automatically by pulling it from the company database. It will offer a an easy and fast registering process for the users. Moreover it will insure information trustability & reliability. 
 
-* ###  Create profil:
+* ###  Customize profile information:
 
-Users can customize their profiles by adding a profile photo, interests, and more.
-Ease of use for any personas.
+Users will have to fill out their profiles by adding a profile picture, their interests, and more.
 
-* ###  Search:
+* ###  Search panel:
 
-The users have the possibility to search for any colleague working in the same company and at the same place.
-Ease of use for any personas external or internal.
-  
-* ###  By criteria:
-
-Customers can filter searches with specificities to find colleagues with the same centers of interest or job.
-Ease of use for any personas.
+Users will be able to search for any coworkers from the company and filter out with more granular data (name, firstname, business unit, job tilte).
 
 * ###  Chat:
 
