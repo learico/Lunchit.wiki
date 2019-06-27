@@ -2,7 +2,7 @@
 
 ## My benchmark is based on these two applications : 
  
-* ##  Facebook Workplace :
+* ##Facebook Workplace :
 
 ###  Performance topic:
 
@@ -28,7 +28,7 @@
 * Help center + contact form to ask for new features that can improve user experience 
 
 
-*  ##  Lunchzeit:
+*  ##Lunchzeit:
 
  ###  Performance topic:
 
@@ -63,7 +63,7 @@
 * Events planning (create events on specific time on date and innvite people to this event).
 
 
-* ## LunchItme : 
+* ##LunchItme : 
 
 Va offrir a ces utilisateur une application facile d'utilisation, faite pour toutes les entreprises et qui a pour objectif principal de rencontrer de nouveaux collaborateurs et de ne jamais déjeuner seul . En les aidants avec des suggestions à rencontrer des personnes pouvant avoir des intérêts commun.
 
