@@ -1,4 +1,4 @@
-****Welcome to the LunchItme wiki!
+## Welcome to the LunchItme wiki!
 
 LunchItMe is a social Web-app that allows employees from the same company to find people who share common interests for lunch.
 
