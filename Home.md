@@ -1,5 +1,8 @@
 ## Welcome to the LunchItme wiki!
 
+[logo](https://github.com/learico/LunchItme/Resources/Logo/logo2.png)
+
+
 LunchItMe is a social Web-app that allows employees from the same company to find people who share common interests for lunch.
 
 The goal is to strengthen links at work by organizing lunch with colleagues, even if they do not know each other because the office environment and the relationship with colleagues are the two main factors contributing to the quality of life at work.
