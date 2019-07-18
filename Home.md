@@ -1,6 +1,6 @@
 ## Welcome to the LunchItme wiki!
 
-[logo](https://github.com/learico/LunchItme/Resources/Logo/logo2.png)
+[[https://github.com/learico/LunchItme/blob/master/Resources/Logo/logo2.png|Logo]]
 
 
 LunchItMe is a social Web-app that allows employees from the same company to find people who share common interests for lunch.
