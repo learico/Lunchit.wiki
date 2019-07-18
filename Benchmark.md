@@ -76,9 +76,10 @@ Va offrir a ces utilisateur une application facile d'utilisation, faite pour tou
 
 **Expérience utilisateur :** interface épure et accessible pour tous  
 
-**Fonctionnalités :**  *  Random suggestion (food, hobbies ...)
-                       *  Lunch request send an invite lunch request in one click
-                       *  Chat 
-                       *  Push notifications
-                       *  Profile customization
+****Fonctionnalités :**
+* Random suggestion (food, hobbies ...)
+* Lunch request send an invite lunch request in one click
+* Chat 
+* Push notifications
+* Profile customization
 
