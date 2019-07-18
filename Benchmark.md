@@ -22,7 +22,7 @@
 
 * First login tutorial (helps users to take advantage off the app in no time)
 * Contact book an search panel (filter by name, firstname, groups, job title and business unite)
-* Profile customisation (profile picture upload, job title, location, business unite)
+* Profile customization (profile picture upload, job title, location, business unite)
 * Access to profile details (email, phone number, spoken languages)
 * Groups : create groups based on interests, professional skills & others
 * Choose the language app 
@@ -42,7 +42,7 @@
 
  ###  User experience:
 
-*  One step authentification
+*  One step authentication
 *  Access to the main features from any pages (sticky footer)
 
 [[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchzeit_footer.png|lunchzeit footer]]
@@ -50,19 +50,19 @@
 
  ###  great features:
 
-* Profile customisation (profile picture upload, job title, interest, business unite)
-* Share availability (set availability for coffe and lunch by using the in app calendar)
+* Profile accusation (profile picture upload, job title, interest, business unite)
+* Share availability (set availability for coffee and lunch by using the in app calendar)
 * Lunch request (send an invite lunch request in one click)
 * Chat (schedule the perfect lunch time and continue to discuss after the meeting)
 
 [[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchziet_chat.png|chat]]
 
-* Randomizer (a specific algorithm to find somone to have lunch with randomly)
+* Randomize (a specific algorithm to find someone to have lunch with randomly)
 
 [[https://github.com/learico/LunchItme/blob/master/Resources/Image/Benchmarck/lunchziet_randomizer.png|randomizer]]
                                                    
 
-* Events planning (create events on specific time on date and innvite people to this event).
+* Events planning (create events on specific time on date and invite people to this event).
 
 
 
@@ -72,13 +72,13 @@ Va offrir a ces utilisateur une application facile d'utilisation, faite pour tou
 
 **Performance topic:** Reliability de la data (call de la bdd existant connection avec des credential déjà existant)
  
-**Ergonomie :** application réactive
+**Ergonomie :** application reactive
 
 **Expérience utilisateur :** interface épure et accessible pour tous  
 
-**Fonctionnalités :**  - Random suggestion (food, hobbies ...)
-                       - Lunch request send an invite lunch request in one click
-                       - Chat 
-                       - Push notifications
-                       - Profile customisation
+**Fonctionnalités :**  *  Random suggestion (food, hobbies ...)
+                       *  Lunch request send an invite lunch request in one click
+                       *  Chat 
+                       *  Push notifications
+                       *  Profile customization
 
