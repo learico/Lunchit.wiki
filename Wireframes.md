@@ -1,9 +1,6 @@
 # Home
 
 [[https://github.com/learico/LunchItme/blob/master/Resources/Wireframes/by hand/Home1.jpg|Home]]
-
-
-
 [[https://github.com/learico/LunchItme/blob/master/Resources/Wireframes/mockups/Home.PNG|Home]]
 
 
