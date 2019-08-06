@@ -12,6 +12,7 @@ It allows the user to meet colleagues with whom they share the same interests, t
 # Summary :
 
 * Benchmark
+[benchmark](https://github.com/learico/LunchItme/wiki/Benchmark)
 * Features
 * Personas
 * Sitemaps
