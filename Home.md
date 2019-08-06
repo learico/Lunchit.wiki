@@ -11,12 +11,11 @@ It allows the user to meet colleagues with whom they share the same interests, t
 
 # Summary :
 
-* Benchmark
-[benchmark](https://github.com/learico/LunchItme/wiki/Benchmark)
-* Features
-* Personas
-* Sitemaps
-* Wireframes
+* [Benchmark](https://github.com/learico/LunchItme/wiki/Benchmark)
+* [Features](https://github.com/learico/LunchItme/wiki/Features)
+* [Personas](https://github.com/learico/LunchItme/wiki/Personas)
+* [Sitemaps](https://github.com/learico/LunchItme/wiki/Sitemaps)
+* [Wireframes](https://github.com/learico/LunchItme/wiki/Wireframes)
 
 
 
