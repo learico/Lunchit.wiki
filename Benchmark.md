@@ -1,4 +1,4 @@
-## To realize LunchItme I made a benchmark by analyzing the pros and cons of social applications having similarities more or less close to my project.
+## To realize LunchIT I made a benchmark by analyzing the pros and cons of social applications having similarities more or less close to my project.
 
 ## My benchmark is based on these two applications : 
  
@@ -66,7 +66,7 @@
 
 
 
- ## LunchItme : 
+ ## LunchIT : 
 
 Va offrir a ces utilisateur une application facile d'utilisation, faite pour toutes les entreprises et qui a pour objectif principal de rencontrer de nouveaux collaborateurs et de ne jamais déjeuner seul . En les aidants avec des suggestions à rencontrer des personnes pouvant avoir des intérêts commun.
 
