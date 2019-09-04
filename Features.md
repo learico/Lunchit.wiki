@@ -1,8 +1,8 @@
-## A non-exhaustive list of LunchItMe core features : 
+## A non-exhaustive list of LunchIT core features : 
 
 * ###  Authentification:
 
-LunchItMe Authentification process is fully integrated to the IT infrastructure of the company. Users will be able to login themselves with their SG ID number and the same password. Any people involve in the SG corporate life, could benefit from LunchItMe.
+LunchIT Authentification process is fully integrated to the IT infrastructure of the company. Users will be able to login themselves with their SG ID number and the same password. Any people involve in the SG corporate life, could benefit from LunchIT.
 
 * ###  Auto Generating profile information:
 
