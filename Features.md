@@ -4,7 +4,7 @@
 
 LunchIT Authentification process is fully integrated to the IT infrastructure of the company. Users will be able to login themselves with their SG ID number and the same password. Any people involve in the SG corporate life, could benefit from LunchIT.
 
-* ###  Auto Generating profile information:
+* ###  Create profile information:
 
 At the first user authentification some mandatory information will be filled automatically by pulling it from the company database. It will offer a an easy and fast registering process for the users. Moreover it will insure information trustability & reliability. 
 
