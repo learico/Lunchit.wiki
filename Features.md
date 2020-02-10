@@ -16,7 +16,7 @@ But also delete the profiles.
 
 * ###  Search panel:
 
-Users will be able to search for any coworkers from the company and filter out with more granular data (name, firstname, business unit, job tilte).
+Users will be able to search for any coworkers from the company and filter out with more granular data (Email, culinaries and hobbies).
 
 * ###  Chat:
 
