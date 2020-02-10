@@ -6,11 +6,13 @@ LunchIT Authentification process is fully integrated to the IT infrastructure of
 
 * ###  Create profile information:
 
-At the first user authentification some mandatory information will be filled automatically by pulling it from the company database. It will offer a an easy and fast registering process for the users. Moreover it will insure information trustability & reliability. 
+During the first authentication of the user, certain mandatory information must be reseinger. It will offer a quick and easy registration process for users and they will then have access to their custom profile. 
 
 * ###  Customize profile information:
 
-Users will have to fill out their profiles by adding a profile picture, their interests, and more.
+
+Users will have access to a view of their profile, modify their profiles by adding a profile photo and or by modifying hobbies, culinaries, etc.
+But also delete the profiles.
 
 * ###  Search panel:
 
