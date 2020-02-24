@@ -4,7 +4,7 @@
 
 ## 2ème Logo
 
-![logo](https://github.com/learico/Lunchit/blob/master/Resources/Logo/logoLongWithe.png)
+![logo](https://github.com/learico/Lunchit/blob/master/Resources/Logo/logoLongWhite.png)
 
 ## 3ème Logo
 
