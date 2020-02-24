@@ -19,6 +19,6 @@ It allows the user to meet colleagues with whom they share the same interests, t
 * [Sitemaps](https://github.com/learico/LunchItme/wiki/Sitemaps)
 * [Wireframes](https://github.com/learico/LunchItme/wiki/Wireframes)
 * [Uml diagrams](https://github.com/learico/LunchItme/wiki/Uml-Diagrams)
-
+* [BrandBook](https://github.com/learico/LunchItme/wiki/Uml-Diagrams)
 
 
