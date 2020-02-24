@@ -1,1 +1,1 @@
-![BrandBook](https://github.com/learico/Lunchit/blob/master/Resources/Charte_Lunchit%20(1).pdf)
+![BrandBook](https://github.com/learico/Lunchit/blob/master/Resources/Charte_Lunchit(1).pdf)
