@@ -7,6 +7,7 @@ The goal is to strengthen links at work by organizing lunch with colleagues, eve
 
 It allows the user to meet colleagues with whom they share the same interests, the same culinary tastes and the skills that interest them at lunch.
 
+https://github.com/learico/Lunchit/blob/master/Resources/Logo/logoLongRedBlack.png
 
 # Summary :
 
